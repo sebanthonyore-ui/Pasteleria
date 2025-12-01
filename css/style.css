@@ -1,0 +1,732 @@
+/* ========================================
+   PROYECTO FINAL - DISEÑO Y DESARROLLO WEB
+   Archivo: style.css - Bakery & Patisserie
+   Responsable: Sebastián Ore
+   ======================================== */
+
+/* ========================================
+   RESET Y ESTILOS GENERALES
+   ======================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Colores del diseño original */
+    --color-beige-light: #FFF4E6;
+    --color-beige: #FFE4C4;
+    --color-brown: #8B6914;
+    --color-brown-dark: #6B5410;
+    --color-gold: #DAA520;
+    --color-coral: #E57373;
+    --color-coral-light: #FFB3B3;
+    --color-pink: #FFD5D5;
+    --color-pink-button: #FFB4B4;
+    --color-red: #E74C3C;
+    --color-white: #FFFFFF;
+    --color-gray: #666666;
+    --color-dark: #333333;
+    --color-footer: #F5E6D3;
+    
+    /* Sombras */
+    --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.15);
+    
+    /* Transiciones */
+    --transition: all 0.3s ease;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--color-dark);
+    background-color: var(--color-white);
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.container-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* ========================================
+   BARRA DE NAVEGACIÓN
+   ======================================== */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: var(--color-white);
+    box-shadow: var(--shadow-md);
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.logo-main {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--color-brown);
+    letter-spacing: 1px;
+}
+
+.logo-sub {
+    font-size: 0.8rem;
+    color: var(--color-gold);
+    letter-spacing: 2px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    margin: 0;
+}
+
+.nav-link {
+    color: var(--color-dark);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: var(--transition);
+    letter-spacing: 0.5px;
+}
+
+.nav-link:hover {
+    color: var(--color-brown);
+}
+
+.nav-link.active {
+    color: var(--color-brown);
+    font-weight: 600;
+}
+
+.btn-pedir {
+    background-color: var(--color-pink-button);
+    color: var(--color-dark);
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 0.9rem;
+}
+
+.btn-pedir:hover {
+    background-color: var(--color-coral-light);
+    transform: translateY(-2px);
+}
+
+.nav-toggle {
+    display: none;
+    color: var(--color-dark);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* ========================================
+   SISTEMA DE PÁGINAS
+   ======================================== */
+.page {
+    display: none;
+    padding-top: 80px;
+}
+
+.page.active {
+    display: block;
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+.hero-section {
+    background-color: var(--color-beige-light);
+    padding: 80px 40px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-title {
+    font-size: 3rem;
+    color: var(--color-brown);
+    margin-bottom: 30px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.hero-text {
+    font-size: 1.1rem;
+    color: var(--color-dark);
+    margin-bottom: 40px;
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.btn-primary {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+.btn-primary:hover {
+    background-color: var(--color-brown-dark);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--color-coral-light);
+    color: var(--color-dark);
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+.btn-secondary:hover {
+    background-color: var(--color-coral);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   BAKERY SHOWCASE
+   ======================================== */
+.bakery-showcase {
+    position: relative;
+    height: 500px;
+    overflow: hidden;
+}
+
+.showcase-image {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.showcase-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.showcase-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-white);
+    text-align: center;
+    padding: 40px;
+}
+
+.showcase-title {
+    font-size: 3.5rem;
+    font-weight: bold;
+    font-style: italic;
+    margin-bottom: 20px;
+    text-transform: lowercase;
+}
+
+.showcase-subtitle {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    max-width: 600px;
+}
+
+.btn-white {
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    padding: 15px 35px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+.btn-white:hover {
+    background-color: var(--color-beige);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   SECCIÓN HISTORIA
+   ======================================== */
+.historia-section {
+    padding: 80px 0;
+    background-color: var(--color-white);
+}
+
+.section-title-red {
+    color: var(--color-red);
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.historia-section .container-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.historia-text p {
+    margin-bottom: 20px;
+    color: var(--color-dark);
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.historia-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--shadow-lg);
+}
+
+/* ========================================
+   ESPECIALIDADES / PRODUCTOS
+   ======================================== */
+.especialidades-section {
+    padding: 80px 40px;
+    background-color: var(--color-white);
+}
+
+.especialidades-section .section-title-red {
+    text-align: left;
+    margin-bottom: 50px;
+}
+
+.productos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    max-width: 1000px;
+}
+
+.producto-card {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.producto-image {
+    flex-shrink: 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+}
+
+.producto-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition);
+}
+
+.producto-card:hover .producto-image img {
+    transform: scale(1.1);
+}
+
+.producto-info {
+    flex: 1;
+    padding-top: 10px;
+}
+
+.producto-name {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: var(--color-dark);
+    margin-bottom: 10px;
+}
+
+.producto-price {
+    font-size: 0.9rem;
+    color: var(--color-gray);
+    margin-bottom: 5px;
+}
+
+.producto-precio {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-dark);
+}
+
+/* ========================================
+   SECCIÓN ¿POR QUÉ NOSOTROS?
+   ======================================== */
+.why-us-section {
+    padding: 80px 0;
+    background-color: var(--color-white);
+}
+
+.why-us-section .container-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.why-us-text p {
+    margin-bottom: 30px;
+    color: var(--color-dark);
+    line-height: 1.8;
+}
+
+.why-us-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-pink {
+    background-color: var(--color-pink-button);
+    color: var(--color-dark);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-pink:hover {
+    background-color: var(--color-coral-light);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background-color: var(--color-white);
+    color: var(--color-dark);
+    padding: 12px 30px;
+    border: 2px solid var(--color-pink-button);
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.btn-outline:hover {
+    background-color: var(--color-pink-button);
+    transform: translateY(-2px);
+}
+
+.why-us-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: var(--shadow-lg);
+}
+
+/* ========================================
+   NEWSLETTER
+   ======================================== */
+.newsletter-section {
+    padding: 60px 40px;
+    background-color: var(--color-white);
+    text-align: center;
+}
+
+.newsletter-title {
+    color: var(--color-red);
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.newsletter-subtitle {
+    color: var(--color-dark);
+    margin-bottom: 30px;
+    font-size: 1rem;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.newsletter-input {
+    flex: 1;
+    min-width: 250px;
+    padding: 12px 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.newsletter-button {
+    background-color: var(--color-dark);
+    color: var(--color-white);
+    padding: 12px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.newsletter-button:hover {
+    background-color: var(--color-brown);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+.footer {
+    background-color: var(--color-footer);
+    padding: 60px 40px 30px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+}
+
+.footer-section h4 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: var(--color-dark);
+}
+
+.footer-section p {
+    color: var(--color-dark);
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    width: 40px;
+    height: 40px;
+    background-color: var(--color-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-dark);
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.social-icons a:hover {
+    background-color: var(--color-brown);
+    color: var(--color-white);
+    transform: translateY(-3px);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    
+    .showcase-title {
+        font-size: 2.5rem;
+    }
+    
+    .historia-section .container-grid,
+    .why-us-section .container-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .productos-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Móviles */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none;
+        position: absolute;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background-color: var(--color-white);
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: var(--shadow-lg);
+        gap: 15px;
+    }
+    
+    .nav-menu.active {
+        display: flex;
+    }
+    
+    .nav-toggle {
+        display: block;
+    }
+    
+    .btn-pedir {
+        padding: 8px 15px;
+        font-size: 0.85rem;
+    }
+    
+    .hero-title {
+        font-size: 1.8rem;
+    }
+    
+    .hero-text {
+        font-size: 1rem;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .showcase-title {
+        font-size: 2rem;
+    }
+    
+    .showcase-subtitle {
+        font-size: 1rem;
+    }
+    
+    .section-title-red {
+        font-size: 1.8rem;
+    }
+    
+    .producto-card {
+        flex-direction: column;
+    }
+    
+    .producto-image {
+        width: 100%;
+        height: 250px;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+    }
+    
+    .newsletter-input {
+        width: 100%;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+    
+    .container-grid {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-main {
+        font-size: 1.1rem;
+    }
+    
+    .logo-sub {
+        font-size: 0.7rem;
+    }
+    
+    .hero-title {
+        font-size: 1.5rem;
+    }
+    
+    .nav-container {
+        padding: 0 20px;
+    }
+}

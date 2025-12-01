@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bakery & Patisserie</title>
+
+    <link rel="icon" href="imagenes/logo.png" type="image/png">
+    
+    <!-- 
+    ========================================
+    PROYECTO FINAL - DISEÑO Y DESARROLLO WEB
+    ========================================
+    
+    Curso: Diseño y Desarrollo Web
+    Profesor: OLWER PASCUAL OSCCO FAJARDO
+    NRC: 1849
+    
+    INTEGRANTES Y RESPONSABILIDADES:
+    
+    1. Sebastián Ore
+       - Página: INICIO
+       - Secciones: Header, productos destacados, sección principal
+    
+    2. Valery Ramos Cabello
+       - Páginas: NOSOTROS y CONTACTO
+       - Secciones: Misión, visión, valores, formulario de contacto
+    
+    3. Mariajose Rodríguez
+       - Página: ESPECIALIDADES (POSTRES)
+       - Secciones: Tortas, pasteles, catering, postres
+    
+    4. Britanny Ruiz
+       - Páginas: NUESTRA HISTORIA y GALERÍA
+       - Secciones: Línea de tiempo, galería de productos
+    
+    ========================================
+    -->
+    
+    <!-- Vinculación de archivos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/valery-nosotros-contacto.css">
+    <link rel="stylesheet" href="css/britanny-historia-galeria.css">
+    <link rel="stylesheet" href="css/mariajose-postres.css">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ========================================
+         BARRA DE NAVEGACIÓN
+         ======================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="imagenes/logo.png" alt="Logo de Bakery & Patisserie - Pastelería artesanal" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-main">BAKERY</span>
+                    <span class="logo-sub">& PATISSERIE</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link active" data-page="inicio">INICIO</a></li>
+                <li><a href="#" class="nav-link" data-page="nosotros">NOSOTROS</a></li>
+                <li><a href="#" class="nav-link" data-page="postres">POSTRES</a></li>
+                <li><a href="#" class="nav-link" data-page="historia">HISTORIA</a></li>
+                <li><a href="#" class="nav-link" data-page="galeria">GALERÍA</a></li>
+                <li><a href="#" class="nav-link" data-page="contacto">CONTACTO</a></li>
+            </ul>
+            <button class="btn-pedir">Pedir aquí</button>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         PÁGINA: INICIO
+         Responsable: Sebastián Ore
+         ======================================== -->
+    <div id="inicio" class="page active">
+        
+        <!-- HERO SECTION -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1 class="hero-title">Pastelería artesanal de excelencia</h1>
+                <p class="hero-text">
+                    Descubre nuestras creaciones únicas elaboradas con ingredientes frescos y seleccionados. 
+                    Desde tortas personalizadas hasta postres exclusivos, ofrecemos calidad y sabor que 
+                    realizan cada celebración.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Lo más dulce de nuestra vitrina</button>
+                    <button class="btn-secondary">El secreto de nuestros postres</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: BAKERY & PATISSERIE -->
+        <section class="bakery-showcase">
+            <div class="showcase-image">
+                <img src="imagenes/inicio/bakery-showcase.jpg" alt="Vitrina de productos artesanales de panadería y pastelería gourmet">
+                <div class="showcase-overlay">
+                    <h2 class="showcase-title">bakery & patisserie</h2>
+                    <p class="showcase-subtitle">La más alta experiencia y calidad de sabores únicos gourmet</p>
+                    <button class="btn-white">Ver todos los productos</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: NUESTRA HISTORIA -->
+        <section class="historia-section">
+            <div class="container-grid">
+                <div class="historia-text">
+                    <h2 class="section-title-red">Nuestra historia</h2>
+                    <p>
+                        Todo comenzó con una idea dulce: transformar simples postres en momentos inolvidables. 
+                        Nuestra pasión por la repostería nació en una pequeña cocina, donde cada receta era una aventura.
+                    </p>
+                    <p>
+                        Al inicio eran solo pasteles para amigos y familia, llenos de creatividad y cariño. 
+                        Poco a poco, los sabores viajaron de boca en boca y fueron conquistando corazones.
+                    </p>
+                    <p>
+                        Nos propusimos hacer que cada postre cuente una historia y acompañe recuerdos únicos. 
+                        Con dedicación, exploramos combinaciones diferentes, colores atrevidos y formas divertidas. 
+                        No somos solo una pastelería, somos un lugar donde la imaginación se hornea a diario.
+                    </p>
+                    <p>
+                        Aquí la tradición se mezcla con la innovación para dar vida a creaciones originales y 
+                        cada pastel que sale de nuestras manos lleva un pedacito de nosotros.
+                    </p>
+                    <p>
+                        Nuestra historia recién empieza, y queremos que tú seas parte de ella. Porque más que 
+                        postres, lo que servimos son experiencias para endulzar tu vida.
+                    </p>
+                </div>
+                <div class="historia-image">
+                    <img src="imagenes/inicio/historia-pasteleria.jpg" alt="Equipo de pasteleros trabajando en nuestra cocina artesanal">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ESPECIALIDAD DE LA CARTA -->
+        <section class="especialidades-section">
+            <h2 class="section-title-red">Especialidad de la Carta</h2>
+            <div class="productos-grid">
+                <!-- Producto 1 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="imagenes/inicio/carrot-cake.jpg" alt="Delicioso pastel de zanahoria con cobertura de queso crema">
+                    </div>
+                    <div class="producto-info">
+                        <h3 class="producto-name">Carrot Cake</h3>
+                        <p class="producto-price">1 UND</p>
+                        <p class="producto-precio">S/50.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 2 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="imagenes/inicio/cupcake-red-velvet.jpg" alt="Set de 6 cupcakes de terciopelo rojo con frosting de queso crema">
+                    </div>
+                    <div class="producto-info">
+                        <h3 class="producto-name">Cupcake Red Velvet</h3>
+                        <p class="producto-price">6 UND</p>
+                        <p class="producto-precio">S/27.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 3 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="imagenes/inicio/cake-chocolate.jpg" alt="Pastel artesanal de chocolate oscuro con ganache">
+                    </div>
+                    <div class="producto-info">
+                        <h3 class="producto-name">Cake de Chocolate</h3>
+                        <p class="producto-price">1 UND</p>
+                        <p class="producto-precio">S/45.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 4 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="imagenes/inicio/torta-fresa.jpg" alt="Torta decorada con fresas frescas y crema batida">
+                    </div>
+                    <div class="producto-info">
+                        <h3 class="producto-name">Torta de Fresa</h3>
+                        <p class="producto-price">1 UND</p>
+                        <p class="producto-precio">S/55.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 5 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="imagenes/inicio/cheesecake.jpg" alt="Cheesecake cremoso decorado con frutos rojos frescos">
+                    </div>
+                    <div class="producto-info">
+                        <h3 class="producto-name">Cheesecake Frutos Rojos</h3>
+                        <p class="producto-price">1 UND</p>
+                        <p class="producto-precio">S/48.00</p>
+                    </div>
+                </div>
+
+                <!-- Producto 6 -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="imagenes/inicio/mini-pasteles.jpg" alt="Colección de 12 mini pasteles gourmet variados">
+                    </div>
+                    <div class="producto-info">
+                        <h3 class="producto-name">Mini Pasteles Gourmet</h3>
+                        <p class="producto-price">12 UND</p>
+                        <p class="producto-precio">S/65.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: ¿POR QUÉ NOSOTROS? -->
+        <section class="why-us-section">
+            <div class="container-grid">
+                <div class="why-us-text">
+                    <h2 class="section-title-red">¿Por qué nosotros?</h2>
+                    <p>
+                        Vivimos nuestros valores y nuestra misión de brindarte una experiencia única de la 
+                        alta cocina gourmet y la accesibilidad y facilidad de llegar a tu exquisito paladar 
+                        de una manera más sencilla y rápida.
+                    </p>
+                    <div class="why-us-buttons">
+                        <button class="btn-pink">Hacer pedido aquí</button>
+                        <button class="btn-outline">Más postres</button>
+                    </div>
+                </div>
+                <div class="why-us-image">
+                    <img src="imagenes/inicio/postres-variados.jpg" alt="Variedad de postres gourmet: tortas, cupcakes y pasteles decorados">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN: NEWSLETTER -->
+        <section class="newsletter-section">
+            <h2 class="newsletter-title">RECIBE NUESTRAS NOVEDADES</h2>
+            <p class="newsletter-subtitle">Inscríbete para recibir nuestras promociones y novedades online</p>
+            <div class="newsletter-form">
+                <input type="email" placeholder="Ingresa tu email" class="newsletter-input">
+                <button class="newsletter-button">SUSCRÍBETE</button>
+            </div>
+        </section>
+
+    </div>
+    <!-- FIN PÁGINA INICIO (Sebastián Ore) -->
+
+    <!-- ========================================
+         PÁGINA: NOSOTROS
+         Responsable: Valery Ramos Cabello
+         ======================================== -->
+    <div id="nosotros" class="page" data-responsable="valery">
+        
+        <section class="nosotros">
+            <h2 class="section-title-red">NOSOTROS</h2>
+            
+            <!-- Misión -->
+            <div class="bloque">
+                <label class="bloque-label">MISIÓN</label>
+                <div class="caja">
+                    Ofrecer un sabor diferente y una vista gustativa diferente por el
+                    intenso sabor de nuestras más cautivadoras recetas de la mejor
+                    calidad y experiencia pastelera en cada paladar atraído.
+                </div>
+            </div>
+            
+            <!-- Visión -->
+            <div class="bloque">
+                <label class="bloque-label">VISIÓN</label>
+                <div class="caja">
+                    Ser la empresa más atractivamente valorada en el sector por su
+                    increíble y sencilla experiencia en linea y sus interesantes y
+                    diferentes sabores únicos.
+                </div>
+            </div>
+            
+            <!-- Valores -->
+            <div class="bloque">
+                <label class="bloque-label">VALORES</label>
+                <div class="valores">
+                    <div class="valor-card">✨ Calidad</div>
+                    <div class="valor-card">🎨 Creatividad</div>
+                    <div class="valor-card">🤝 Servicio</div>
+                    <div class="valor-card">🚀 Innovación</div>
+                </div>
+            </div>
+            
+            <!-- Imagen + Equipo -->
+            <div class="seccion-dos">
+                <div class="imagen" id="imgEquipo">
+                    <img src="imagenes/nosotros/pasteleria.jpg" alt="Interior de nuestra pastelería mostrando el equipo de trabajo y productos">
+                </div>
+                <div class="info-equipo">
+                    <h3>Nuestro Equipo</h3>
+                    <p>
+                        Vivimos nuestros valores y nuestra misión de brindarte una
+                        experiencia única de la alta cocina gourmet y la accesibilidad y
+                        facilidad de llegar a tu exquisito paladar de una manera más
+                        sencilla y rápida.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+    <!-- FIN PÁGINA NOSOTROS (Valery Ramos) -->
+
+<!-- ========================================
+         PÁGINA: POSTRES
+         Responsable: Mariajose Rodríguez
+         ======================================== -->
+    <div id="postres" class="page" data-responsable="maria">
+        
+        <!-- HERO POSTRES -->
+        <section class="hero-postres">
+            <div class="hero-content">
+                <h1 class="section-title-red">Nuestras Especialidades</h1>
+                <p class="subtitle-postres">Descubre nuestra variedad de postres artesanales</p>
+            </div>
+        </section>
+
+        <!-- GRID DE CATEGORÍAS -->
+        <section class="categorias-postres">
+            <div class="container">
+                
+                <div class="categorias-grid">
+    
+                    <!-- CATEGORÍA 1: Tortas Gourmet -->
+                    <article class="categoria-card" data-categoria="tortas">
+                        <div class="categoria-imagen">
+                            <img src="imagenes/postres/tortas gourmet.jpg" alt="Tortas gourmet personalizadas de múltiples pisos con decoraciones elegantes">
+                            <div class="categoria-overlay">
+                                <h3>Tortas Gourmet</h3>
+                                <p>Tortas personalizadas para tus celebraciones especiales</p>
+                                <button class="btn-ver-detalles" onclick="mostrarDetalles('tortas')">
+                                    Ver Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CATEGORÍA 2: Pasteles Personalizados -->
+                    <article class="categoria-card" data-categoria="pasteles">
+                        <div class="categoria-imagen">
+                            <img src="imagenes/postres/pasteles personalizados.jpg" alt="Pasteles personalizados con diseños únicos y creativos">
+                            <div class="categoria-overlay">
+                                <h3>Pasteles Personalizados</h3>
+                                <p>Diseños únicos hechos a tu medida</p>
+                                <button class="btn-ver-detalles" onclick="mostrarDetalles('pasteles')">
+                                    Ver Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CATEGORÍA 3: Postres Finos -->
+                    <article class="categoria-card" data-categoria="postres-finos">
+                        <div class="categoria-imagen">
+                            <img src="imagenes/postres/postres finos.jpg" alt="Postres finos y elegantes para paladares exigentes">
+                            <div class="categoria-overlay">
+                                <h3>Postres Finos</h3>
+                                <p>Delicias exclusivas para paladares exigentes</p>
+                                <button class="btn-ver-detalles" onclick="mostrarDetalles('postres-finos')">
+                                    Ver Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CATEGORÍA 4: Repostería Básica -->
+                    <article class="categoria-card" data-categoria="basica">
+                        <div class="categoria-imagen">
+                            <img src="imagenes/postres/reposteria clasica.jpg" alt="Repostería clásica con recetas tradicionales y auténticas">
+                            <div class="categoria-overlay">
+                                <h3>Repostería Clásica</h3>
+                                <p>Los clásicos que nunca pasan de moda</p>
+                                <button class="btn-ver-detalles" onclick="mostrarDetalles('basica')">
+                                    Ver Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CATEGORÍA 5: Productos sin Azúcar -->
+                    <article class="categoria-card" data-categoria="sin-azucar">
+                        <div class="categoria-imagen">
+                            <img src="imagenes/postres/productos sin azucar.jpg" alt="Productos sin azúcar saludables con ingredientes naturales">
+                            <div class="categoria-overlay">
+                                <h3>Productos sin Azúcar</h3>
+                                <p>Opciones saludables sin renunciar al sabor</p>
+                                <button class="btn-ver-detalles" onclick="mostrarDetalles('sin-azucar')">
+                                    Ver Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- CATEGORÍA 6: Catering -->
+                    <article class="categoria-card" data-categoria="catering">
+                        <div class="categoria-imagen">
+                            <img src="imagenes/postres/catering.jpg" alt="Servicio de catering con variedad de postres para eventos y celebraciones">
+                            <div class="categoria-overlay">
+                                <h3>Catering y Eventos</h3>
+                                <p>Soluciones completas para tus eventos</p>
+                                <button class="btn-ver-detalles" onclick="mostrarDetalles('catering')">
+                                    Ver Detalles
+                                </button>
+                            </div>
+                        </div>
+                    </article>
+
+                </div> <!-- Cierre de categorias-grid -->
+            </div> <!-- Cierre de container -->
+        </section> <!-- Cierre de categorias-postres -->
+
+        <!-- SECCIÓN DE DETALLES (Modal interno) -->
+        <div id="modal-detalles" class="modal-detalles oculto">
+            <div class="modal-contenido">
+                <button class="btn-cerrar" onclick="cerrarDetalles()">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div id="contenido-detalle">
+                    <!-- Aquí se cargará el contenido dinámicamente -->
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- FIN PÁGINA POSTRES (Mariajose Rodríguez) -->
+
+        <!-- SECCIÓN DE DETALLES (Modal interno) -->
+        <div id="modal-detalles" class="modal-detalles oculto">
+            <div class="modal-contenido">
+                <button class="btn-cerrar" onclick="cerrarDetalles()">
+                    <i class="fas fa-times"></i>
+                </button>
+                <div id="contenido-detalle">
+                    <!-- Aquí se cargará el contenido dinámicamente -->
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <!-- FIN PÁGINA POSTRES (Mariajose Rodríguez) -->
+
+<!-- ========================================
+         PÁGINA: HISTORIA
+         Responsable: Britanny Ruiz
+         ======================================== -->
+    <div id="historia" class="page" data-responsable="britanny">
+        
+        <section class="nuestrahistoria">
+
+            <h2>NUESTRA HISTORIA</h2>
+            <p class="intro-historia">
+                De una pequeña cocina casera a una pastelería llena de momentos dulces.
+                Aquí te contamos cómo empezó todo y por qué hoy seguimos creando postres
+                que acompañan tus mejores recuerdos.
+            </p>
+
+            <!-- CUADRÍCULA DE 4 BLOQUES -->
+            <div class="grid-historia">
+
+                <!-- Bloque 1: Cómo comenzamos -->
+                <div class="bloque caja">
+                    <h3>Cómo comenzamos</h3>
+                    <p>Todo comenzó con una idea dulce: transformar simples postres en momentos inolvidables. Nuestra pasión por la repostería nació en una pequeña cocina, donde cada receta era una aventura.</p>
+                    <p>Al inicio eran solo pasteles para amigos y familia, llenos de creatividad y cariño.</p>
+                    <p>Poco a poco, los sabores viajaron de boca en boca y fueron conquistando corazones.</p>
+                </div>
+
+                <!-- Bloque 2: Imagen 1 -->
+                <div class="bloque caja imagen-caja">
+                    <img src="imagenes/historia/equipo1.jpg" alt="Nuestro equipo de pasteleros en los inicios de la empresa">
+                </div>
+
+                <!-- Bloque 3: Imagen 2 -->
+                <div class="bloque caja imagen-caja">
+                    <img src="imagenes/historia/equipo2.jpg" alt="Equipo de repostería trabajando en la elaboración de pasteles artesanales">
+                </div>
+
+                <!-- Bloque 4: Seguimos creciendo -->
+                <div class="bloque caja">
+                    <h3>¡Seguimos Creciendo!</h3>
+                    <p>Nos propusimos hacer que cada postre cuente una historia y acompañe recuerdos únicos.</p>
+                    <p>Con el tiempo, perfeccionamos técnicas, ampliamos nuestro menú y comenzamos a diseñar postres más creativos, personalizados y de mayor calidad.</p>
+                    <p>Cada cliente, cada celebración y cada postre nos inspira a seguir innovando y creando sabores que endulcen tu vida.</p>
+                </div>
+
+            </div>
+
+            <!-- LÍNEA DE TIEMPO -->
+            <div class="linea-tiempo">
+                <div class="linea-tiempo-titulo">Momentos inolvidables</div>
+
+                <div class="momentos">
+                    <div class="momento-card">
+                        <h4>¡Nuestro Primer Año!</h4>
+                        <p>Primer año de la pastelería.</p>
+                        <img src="imagenes/historia/1año.jpg" alt="Celebración del primer aniversario de Bakery & Patisserie">
+                    </div>
+                    
+                    <div class="momento-card">
+                        <h4>Reconocimiento a mejor pastelería local.</h4>
+                        <img src="imagenes/historia/reconocimiento.jpg" alt="Certificado de reconocimiento como mejor pastelería local del distrito">
+                    </div>
+                    
+                    <div class="momento-card">
+                        <h4>¡Celebramos nuestros 5 años!</h4>
+                        <img src="imagenes/historia/5años.jpg" alt="Celebración del quinto aniversario con clientes y equipo de trabajo">
+                    </div>
+
+                    <div class="momento-card actualidad">
+                        <div class="texto">
+                            <h4>Actualidad</h4>
+                            <p>Ganadores del premio creativo.</p>
+                        </div>
+                        <img src="imagenes/historia/pasteleria1.jpg" alt="Pastelería moderna mostrando nuestras instalaciones actuales y productos gourmet">
+                    </div>
+                </div>
+            </div>
+
+            <!-- IMAGEN + MENSAJE -->
+            <div class="seccion-dos">
+                <div class="historia" id="historia-img">
+                    <img src="imagenes/historia/historia.jpg" alt="Fotografía histórica de nuestra primera ubicación y productos iniciales">
+                </div>
+
+                <div class="tiempo_equipo">
+                    <h3>Detrás de Nuestra Historia</h3>
+                    <p>Con el tiempo, perfeccionamos técnicas, ampliamos nuestro menú y comenzamos a diseñar postres más creativos, más personalizados y con mayor calidad. Nacieron nuestras líneas especiales para celebraciones, detalles corporativos y piezas exclusivas hechas a mano.</p>
+                    <p>Nuestra historia recién empieza, y queremos que tú seas parte de ella. Y aunque ya hemos avanzado mucho, lo más emocionante de nuestra historia es que aún estamos empezando.</p>
+                    <p>Cada cliente, cada celebración y cada postre nos inspira a seguir innovando, soñando y creando sabores que endulcen tu vida. Porque más que postres, creamos experiencias. Y queremos que tú sigas siendo parte de nuestra historia.</p>
+                </div>
+            </div>
+
+        </section>
+        
+    </div>
+    <!-- FIN PÁGINA HISTORIA (Britanny Ruiz) -->
+
+    <!-- ========================================
+         PÁGINA: GALERÍA
+         Responsable: Britanny Ruiz
+         ======================================== -->
+    <div id="galeria" class="page" data-responsable="britanny">
+        
+        <section class="galeria-contenedor">
+
+            <h1 class="galeria-titulo">Galería de Productos</h1>
+
+            <div class="galeria-intro">
+                <p>
+                    Aquí encontrarás algunos de nuestros postres más especiales: 
+                    pasteles, cupcakes y dulces pensados para acompañar tus mejores momentos.
+                </p>
+            </div>
+
+            <div class="grid-productos">
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/cheescake-fresa.jpg" alt="Cheesecake de frutos rojos con base de galleta y cobertura de fresas frescas">
+                    </div>
+                    <h3>Cheesecake de frutos rojos</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/karrot-cake.jpg" alt="Pastel de zanahoria artesanal con nueces y frosting de queso crema">
+                    </div>
+                    <h3>Karrot Cake</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/pastel-chocolate-frambuesas.jpg" alt="Elegante pastel de chocolate oscuro decorado con frambuesas frescas">
+                    </div>
+                    <h3>Pastel de chocolate con Frambuesas</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/pastel-berries.jpg" alt="Pastel gourmet de arándanos con crema batida y frutos frescos">
+                    </div>
+                    <h3>Pastel de Arándanos</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/pastel-pistacho.jpg" alt="Delicado pastel de pistacho con glaseado verde y pistachos triturados">
+                    </div>
+                    <h3>Pastel de Pistacho</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/muffin-red-velvet.jpg" alt="Muffins de terciopelo rojo con frosting de queso crema y decoración">
+                    </div>
+                    <h3>Muffins de Red Velvet</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/bocaditos.jpg" alt="Colección de mini bocaditos dulces variados para eventos y celebraciones">
+                    </div>
+                    <h3>Mini bocaditos sorpresa</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/moca-mini.jpg" alt="Mini pasteles de moka con capas de café y crema de mantequilla">
+                    </div>
+                    <h3>Mocca Mini Special Cake</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/arma-tu-caja.jpg" alt="Caja personalizable con selección variada de postres gourmet a tu elección">
+                    </div>
+                    <h3>Especial Arma tu caja</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/pie-limon.jpg" alt="Pie de limón con merengue italiano tostado y ralladura cítrica">
+                    </div>
+                    <h3>Pie de limon</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/torta-chocolate-fresas.jpg" alt="Torta especial de chocolate belga con fresas frescas y ganache brillante">
+                    </div>
+                    <h3>Especial Pastel de chocolate con Fresas</h3>
+                </article>
+
+                <article class="producto">
+                    <div class="producto-imagen">
+                        <img src="imagenes/galeria/porcion-bocaditos.jpg" alt="Porción individual de bocaditos mini variados en presentación elegante">
+                    </div>
+                    <h3>Combinación de bocaditos mini</h3>
+                </article>
+
+            </div>
+
+            <div class="boton-final">
+                <a href="#" class="btn-mas">¡Me gustaría saber más!</a>
+            </div>
+
+        </section>
+        
+    </div>
+    <!-- FIN PÁGINA GALERÍA (Britanny Ruiz) -->
+
+    <!-- ========================================
+         PÁGINA: CONTACTO
+         Responsable: Valery Ramos Cabello
+         ======================================== -->
+    <div id="contacto" class="page" data-responsable="valery">
+        
+        <div class="contacto-wrapper">
+            <h2>Contacto</h2>
+            <div class="linea"></div>
+
+            <div class="contact-grid">
+
+                <!-- FORMULARIO -->
+                <div>
+                    <form id="contact-form" class="form-box">
+                        <h3>Formulario de Contacto</h3>
+
+                        <input id="nombre" type="text" placeholder="Nombre completo" required>
+                        <input id="correo" type="email" placeholder="Correo electrónico" required>
+                        <input id="telefono" type="text" placeholder="Teléfono">
+                        <input id="asunto" type="text" placeholder="Asunto">
+                        <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+
+                        <button type="submit" class="btn">ENVIAR MENSAJE</button>
+                    </form>
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div>
+                    <div class="info-box">
+                        <div class="info-title">INFORMACIÓN</div>
+
+                        <p><b>📍 Dirección</b><br>Calle fanny, miraflores</p>
+                        <p><b>📞 Cel:</b><br>966 856 213</p>
+                        <p><b>Email 📧</b><br>bakery@pasteleria.com</p>
+                        <p><b>Horario</b><br>
+                           Lunes a Viernes: 9:00 am - 6:00pm<br>
+                           Sábados: 9:00 am - 2:00pm
+                        </p>
+                    </div>
+
+                    <div class="map-box">
+                        <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!3d3901.723513421871!2d-77.0427937250757!3d-12.06210608813702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8bde04c3cd1%3A0x1cf44d9a25d5a96!2sPlaza%20San%20Mart%C3%ADn!5e0!3m2!1ses!2spe!4v1709511110000!5m2!1ses!2spe" 
+                        width="100%" 
+                        height="180" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Mapa de ubicación de Bakery & Patisserie en Miraflores, Lima">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        
+    </div>
+    <!-- FIN PÁGINA CONTACTO (Valery Ramos) -->
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Síguenos en Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Conéctate en LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Suscríbete a nuestro canal de YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Síguenos en Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>NUESTRAS TIENDAS</h4>
+                <p><strong>CONTÁCTATE CON NOSOTROS</strong></p>
+                <p>whatsapp: 968 858 213</p>
+                <p>correo: bakery@pasteleria.com</p>
+            </div>
+            
+            <div class="footer-section">
+                <p>Horario de atención</p>
+                <p>Conoce más sobre nosotros</p>
+                <p>Preguntas frecuentes</p>
+            </div>
+            
+            <div class="footer-section">
+                <p>Políticas de privacidad</p>
+                <p>Términos y condiciones</p>
+                <p>Libro de reclamaciones</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vinculación del archivo JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/valery-forms.js"></script>
+    <script src="js/britanny-galeria.js"></script>
+    <script src="js/mariajose-postres.js"></script>
+</body>
+</html>

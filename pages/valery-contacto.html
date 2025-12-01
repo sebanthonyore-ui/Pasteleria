@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Bakery & Patisserie</title>
+    
+    <!-- 
+    ========================================
+    PÁGINA: CONTACTO
+    Responsable: Valery Ramos Cabello
+    Secciones: Formulario de contacto, información
+    ========================================
+    -->
+    
+    <!-- Vinculación de archivos CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/valery-nosotros-contacto.css">
+    
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- ========================================
+         BARRA DE NAVEGACIÓN
+         ======================================== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="imagenes/logo.png" alt="Bakery Logo" class="logo-img">
+                <div class="logo-text">
+                    <span class="logo-main">BAKERY</span>
+                    <span class="logo-sub">& PATISSERIE</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">INICIO</a></li>
+                <li><a href="valery-nosotros.html" class="nav-link">NOSOTROS</a></li>
+                <li><a href="pages/mariajose-postres.html" class="nav-link">POSTRES</a></li>
+                <li><a href="britanny-historia.html" class="nav-link">HISTORIA</a></li>
+                <li><a href="britanny-galeria.html" class="nav-link">GALERÍA</a></li>
+                <li><a href="valery-contacto.html" class="nav-link active">CONTACTO</a></li>
+            </ul>
+            <button class="btn-pedir">Pedir aquí</button>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================
+         CONTENIDO: CONTACTO
+         ======================================== -->
+    <main>
+        <div class="contacto-wrapper">
+            <h2>Contacto</h2>
+            <div class="linea"></div>
+
+            <div class="contact-grid">
+
+                <!-- FORMULARIO -->
+                <div>
+                    <form id="contact-form" class="form-box">
+                        <h3>Formulario de Contacto</h3>
+
+                        <input id="nombre" type="text" placeholder="Nombre completo" required>
+                        <input id="correo" type="email" placeholder="Correo electrónico" required>
+                        <input id="telefono" type="text" placeholder="Teléfono">
+                        <input id="asunto" type="text" placeholder="Asunto">
+                        <textarea id="mensaje" placeholder="Mensaje" required></textarea>
+
+                        <button type="submit" class="btn">ENVIAR MENSAJE</button>
+                    </form>
+                </div>
+
+                <!-- INFORMACIÓN -->
+                <div>
+                    <div class="info-box">
+                        <div class="info-title">INFORMACIÓN</div>
+
+                        <p><b>📍 Dirección</b><br>Calle fanny, miraflores</p>
+                        <p><b>📞 Cel:</b><br>966 856 213</p>
+                        <p><b>Email 📧</b><br>bakery@pasteleria.com</p>
+                        <p><b>Horario</b><br>
+                           Lunes a Viernes: 9:00 am - 6:00pm<br>
+                           Sábados: 9:00 am - 2:00pm
+                        </p>
+                    </div>
+
+                    <div class="map-box">
+                        <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!3d3901.723513421871!2d-77.0427937250757!3d-12.06210608813702!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8bde04c3cd1%3A0x1cf44d9a25d5a96!2sPlaza%20San%20Mart%C3%ADn!5e0!3m2!1ses!2spe!4v1709511110000!5m2!1ses!2spe" 
+                        width="100%" 
+                        height="180" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- ========================================
+         FOOTER
+         ======================================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>NUESTRAS TIENDAS</h4>
+                <p><strong>CONTÁCTATE CON NOSOTROS</strong></p>
+                <p>whatsapp: 968 858 213</p>
+                <p>correo: bakery@pasteleria.com</p>
+            </div>
+            
+            <div class="footer-section">
+                <p>Horario de atención</p>
+                <p>Conoce más sobre nosotros</p>
+                <p>Preguntas frecuentes</p>
+            </div>
+            
+            <div class="footer-section">
+                <p>Políticas de privacidad</p>
+                <p>Términos y condiciones</p>
+                <p>Libro de reclamaciones</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Vinculación del archivo JavaScript -->
+    <script src="js/script.js"></script>
+    <script src="js/valery-forms.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+/* ========================================
+   CSS DE VALERY RAMOS CABELLO
+   Páginas: NOSOTROS y CONTACTO
+   ======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+/* ========================================
+   ESTILOS GENERALES PARA PÁGINAS DE VALERY
+   ======================================== */
+
+/* Para que funcione en el index.html con el sistema de páginas */
+#nosotros .nosotros,
+#contacto .contacto-wrapper {
+    padding-top: 40px;
+}
+
+/* ========================================
+   PÁGINA: NOSOTROS
+   ======================================== */
+
+.nosotros {
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 25px;
+    box-shadow: 0 6px 30px rgba(0,0,0,0.10);
+    max-width: 1200px;
+    margin: 60px auto;
+    color: #4a2e1a;
+    border: 1px solid #f0d9c2;
+}
+
+.nosotros h2 {
+    text-align: center;
+    font-size: 38px;
+    color: #8a5430;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Bloques de Misión, Visión, Valores */
+.bloque {
+    margin-bottom: 30px;
+}
+
+.bloque-label {
+    display: inline-block;
+    background: linear-gradient(90deg, #c49a6c, #8a5a3c);
+    color: white;
+    padding: 8px 18px;
+    font-size: 15px;
+    border-radius: 10px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.bloque .caja {
+    border: 1px solid #e4c7a2;
+    background: #fffaf4;
+    padding: 18px;
+    margin-top: 10px;
+    border-radius: 12px;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Valores */
+.valores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 18px;
+    margin-top: 18px;
+}
+
+.valor-card {
+    background: #ffe8ef;
+    border: 2px solid #f7c6d5;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 17px;
+    color: #b86a74;
+    transition: .3s ease;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.valor-card:hover {
+    transform: translateY(-5px) scale(1.03);
+    background: #ffd9e6;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Sección Equipo */
+.seccion-dos {
+    display: flex;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.imagen {
+    flex: 1 1 350px;
+    height: 260px;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 2px solid #debfa1;
+    transition: .3s;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.imagen:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Animación zoom para la imagen */
+.imagen.zoom {
+    animation: zoomEffect 0.4s ease;
+}
+
+@keyframes zoomEffect {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+.info-equipo {
+    flex: 1 1 350px;
+    background: #fff5eb;
+    border: 1px solid #e8cbad;
+    border-radius: 18px;
+    padding: 25px;
+    line-height: 1.7;
+    box-shadow: 0 3px 14px rgba(0,0,0,0.05);
+}
+
+.info-equipo h3 {
+    color: #8a5430;
+    font-size: 24px;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+}
+
+/* ========================================
+   PÁGINA: CONTACTO
+   ======================================== */
+
+.contacto-wrapper {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.contacto-wrapper h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #a66b3f;
+    font-weight: 600;
+}
+
+.linea {
+    width: 70px;
+    height: 4px;
+    background: #d19b6c;
+    margin: 8px auto 25px;
+    border-radius: 4px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+}
+
+/* Formulario */
+.form-box {
+    background: #ffffff;
+    border: 1px solid #efdbc5;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.form-box h3 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: #b17148;
+    text-align: center;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: #fffaf5;
+    border: 1px solid #e6c8a8;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: .25s;
+    box-sizing: border-box;
+}
+
+.form-box input:focus,
+.form-box textarea:focus {
+    border-color: #d58d55;
+    box-shadow: 0 0 6px rgba(213,141,85,0.3);
+    outline: none;
+}
+
+.form-box textarea {
+    min-height: 120px;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+    background: #d38d59;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #b67042;
+    transform: scale(1.03);
+}
+
+/* Información de contacto */
+.info-box {
+    background: #fffaf5;
+    border: 1px solid #e5c9aa;
+    border-radius: 14px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.info-title {
+    background: #d8a474;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-weight: 600;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.info-box p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+/* Mapa */
+.map-box {
+    margin-top: 15px;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid #e0c5a5;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+
+.map-box iframe {
+    display: block;
+    width: 100%;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+
+@media (max-width: 800px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .nosotros {
+        padding: 30px;
+    }
+
+    .imagen {
+        height: 200px;
+    }
+    
+    .seccion-dos {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .nosotros h2 {
+        font-size: 28px;
+    }
+    
+    .contacto-wrapper h2 {
+        font-size: 26px;
+    }
+    
+    .valores {
+        grid-template-columns: 1fr;
+    }
+    
+    .nosotros {
+        padding: 20px;
+        margin: 30px auto;
+    }
+    
+    .contacto-wrapper {
+        padding: 10px;
+    }
+}
